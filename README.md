@@ -6,6 +6,13 @@ Gözleri olan, ışık saçan, telefondan yönetilen 3D baskılı küçük bir m
 
 *DeskBuddy (I named mine Zuzu) is a 3D-printed ESP32 desk robot with OLED eyes, an LED ring, a focus timer and a phone web interface (Turkish UI).*
 
+![DeskBuddy](images/cover.jpg)
+
+| ![Gözler](images/eyes.jpg) | ![Ekrana yazı](images/message.jpg) |
+|---|---|
+| ![Sayaç ayarı](images/timer.jpg) | ![Zar](images/dice.jpg) |
+| ![Merhaba](images/hello.jpg) | |
+
 ## Özellikler
 - OLED ekranda hareketli gözler ve ruh halleri
 - Saat (internetten) ve süresi ayarlanabilir çalışma sayacı
