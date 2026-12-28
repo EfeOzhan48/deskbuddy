@@ -10,7 +10,7 @@ Gözleri olan, ışık saçan, telefondan yönetilen 3D baskılı küçük bir m
 
 | ![Gözler](images/eyes.jpg) | ![Ekrana yazı](images/message.jpg) |
 |---|---|
-| ![Sayaç ayarı](images/timer-setup.jpg) | ![Zar](images/dice.jpg) |
+| ![Sayaç ayarı](images/timer-25.jpg) | ![Zar](images/dice.jpg) |
 | ![Uyku modu](images/sleep.jpg) | |
 
 ## Özellikler
